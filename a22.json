@@ -11,6 +11,36 @@
   },
   "releases": [
     {
+      "version": "9.0.4",
+      "version_code": 90004,
+      "build_date": "2026-11-28",
+      "android_version": "17",
+      "oneui_version": "90000",
+      "security_patch": "2026-10-05",
+      "build_fingerprint": "samsung/a34xxx/a34x:17/CP2A.260605.016/A346BXXUHGZJ8:user/release-keys",
+      "device_model": "SM-A225F",
+      "kernel_version": "4.14.364-firework",
+      "partition_layout": "a-only",
+      "changelog": [
+        "Smoother animations and scrolling with a new CPU governor",
+        "More free memory, the system no longer swaps as aggressively",
+        "YouTube plays in hardware (VP9) instead of software AV1 and stops dropping frames",
+        "Updated GPU driver on the A32/A32M for better performance and app compatibility",
+        "Telegram no longer freezes the phone while opening its login screen",
+        "Compact \"Brief\" notification pop-ups show up again",
+        "One boot-time error is gone (Samsung eSE daemon could not start on this port), NFC is unaffected",
+        "Incremental updates now install the kernel when it changes"
+      ],
+      "changelog_full": "https://github.com/LumiROM/LumiROM/blob/main/changelogs/LumiROM%209.0.x/LumiROM%209.0.4.md",
+      "download": {
+        "url": "https://huggingface.co/buckets/LuminousJD418/LumiROM/resolve/ROMs/9.0.4/SM-A225F/LumiROM_9.0.4-28112026_OFFICIAL_a22.zip?download=true",
+        "filename": "LumiROM_9.0.4-28112026_OFFICIAL_a22.zip",
+        "size_bytes": 3850917725,
+        "sha256": "7cbe02a9136143df88a8b893337bd5245a1a313de5f437d147d009b70cc2b27e",
+        "install_type": "recovery_zip"
+      }
+    },
+    {
       "version": "9.0.3",
       "version_code": 90003,
       "build_date": "2026-11-21",

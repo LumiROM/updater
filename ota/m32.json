@@ -11,32 +11,32 @@
   },
   "releases": [
     {
-      "version": "9.0.3",
-      "version_code": 90003,
-      "build_date": "2026-11-21",
+      "version": "9.0.4",
+      "version_code": 90004,
+      "build_date": "2026-11-28",
       "android_version": "17",
       "oneui_version": "90000",
       "security_patch": "2026-10-05",
       "build_fingerprint": "samsung/a34xxx/a34x:17/CP2A.260605.016/A346BXXUHGZJ8:user/release-keys",
       "device_model": "SM-M325F",
-      "kernel_version": "4.14.357",
+      "kernel_version": "4.14.356-OrkGabb",
       "partition_layout": "a-only",
       "changelog": [
-        "Fixed the 30-second freeze and soft reboot when opening Chromium-based browsers and some banking apps",
-        "Fixed the FaceService crash loop that affected face detection",
-        "Fixed blank or white JPEG photos at the kernel level",
-        "Fixed the crash in Settings > Extra settings > Hide developer status",
-        "Fixed the reboot menu crashing when choosing Reboot, Recovery or Download",
-        "The screen no longer turns off while the lock screen is still loading, so no more pressing power two or three times",
-        "Removed the leftover User guide entry from Settings",
-        "The installer now removes prism apps that are useless"
+        "Smoother animations and scrolling with a new CPU governor",
+        "More free memory, the system no longer swaps as aggressively",
+        "YouTube plays in hardware (VP9) instead of software AV1 and stops dropping frames",
+        "Updated GPU driver on the A32/A32M for better performance and app compatibility",
+        "Telegram no longer freezes the phone while opening its login screen",
+        "Compact \"Brief\" notification pop-ups show up again",
+        "One boot-time error is gone (Samsung eSE daemon could not start on this port), NFC is unaffected",
+        "Incremental updates now install the kernel when it changes"
       ],
-      "changelog_full": "https://github.com/LumiROM/LumiROM/blob/main/changelogs/LumiROM%209.0.x/LumiROM%209.0.3.md",
+      "changelog_full": "https://github.com/LumiROM/LumiROM/blob/main/changelogs/LumiROM%209.0.x/LumiROM%209.0.4.md",
       "download": {
-        "url": "https://huggingface.co/buckets/LuminousJD418/OTAs/resolve/9.0.3/SM-M325F/LumiROM_9.0.3-21112026_OFFICIAL_m32-INCREMENTAL_from_9.0.2.zip?download=true",
-        "filename": "LumiROM_9.0.3-21112026_OFFICIAL_m32-INCREMENTAL_from_9.0.2.zip",
-        "size_bytes": 224892350,
-        "sha256": "ca66051c51a75eab13c04f2d68fce571995f7f9f93bc6b7bf67537ffc787a30b",
+        "url": "https://huggingface.co/buckets/LuminousJD418/OTAs/resolve/9.0.4/SM-M325F/LumiROM_9.0.4-28112026_OFFICIAL_m32-INCREMENTAL_from_9.0.3.zip?download=true",
+        "filename": "LumiROM_9.0.4-28112026_OFFICIAL_m32-INCREMENTAL_from_9.0.3.zip",
+        "size_bytes": 9134480,
+        "sha256": "5eb3fa412d46aecaa8f0ebb358a6910c8cc5aa3ea1f3b3a2436d3b6a0e0e6b90",
         "install_type": "recovery_zip"
       }
     }
