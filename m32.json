@@ -11,6 +11,40 @@
   },
   "releases": [
     {
+      "version": "9.1.0",
+      "version_code": 90100,
+      "build_date": "2026-12-31",
+      "android_version": "17",
+      "oneui_version": "90000",
+      "security_patch": "2026-11-05",
+      "build_fingerprint": "samsung/a17xx/a17:17/CP2A.260605.016/A175FXXS8DZK3:user/release-keys",
+      "device_model": "SM-M325F",
+      "kernel_version": "4.14.357-openela-lumi418-m32",
+      "partition_layout": "a-only",
+      "changelog": [
+        "New Galaxy A17 4G base (One UI 9). Clean flash recommended when coming from 9.0.x",
+        "Smoother animations, scrolling and app launches across the system",
+        "Faster and smoother Quick Settings",
+        "In-display fingerprint support on the Galaxy A32 family restored on the new base",
+        "Bluetooth compatibility fixed on the new base",
+        "MediaTek engineering mode restored",
+        "Knox Guard 3.0 disabled and its client removed, fixing the error 8135 lock",
+        "Galaxy M32 camera fixed with the new Camera app (16 MP default rear, 12 MP front)",
+        "Galaxy A22 and M32 now use the faster vendor JPEG path",
+        "Galaxy M32 boot fixed for the new EROFS system",
+        "Chrome/AppZygote freeze fix kept on the new base",
+        "Known issue: Chromium-based browsers on Galaxy M32 can still cause a soft reboot"
+      ],
+      "changelog_full": "https://github.com/LumiROM/LumiROM/blob/main/changelogs/LumiROM%209.1.x/LumiROM%209.1.0.md",
+      "download": {
+        "url": "https://huggingface.co/buckets/LuminousJD418/LumiROM/resolve/ROMs/9.1.0/SM-M325F/LumiROM_9.1.0-31122026_OFFICIAL_m32.zip?download=true",
+        "filename": "LumiROM_9.1.0-31122026_OFFICIAL_m32.zip",
+        "size_bytes": 3580075924,
+        "sha256": "582034f295c9019ce55278951d4facb0bd04b1242b9752c76f5fa30d8dfcf83a",
+        "install_type": "recovery_zip"
+      }
+    },
+    {
       "version": "9.0.4",
       "version_code": 90004,
       "build_date": "2026-11-28",
